@@ -1,0 +1,605 @@
+[
+ {
+  "slug": "famous-intros-nothing-else",
+  "title_ja": "名曲、イントロだけ",
+  "title_en": "Famous Intros, Nothing Else",
+  "desc": "名曲のイントロだけを延々と弾く。続きは、来ない。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzM0MDkyMDI2LnBuZw==/315x250%23c/uFArBD.png",
+  "url": "https://diffinity.itch.io/famous-intros-nothing-else"
+ },
+ {
+  "slug": "kacho-on-ice",
+  "title_ja": "課長、氷上に立つ",
+  "title_en": "The Section Chief on Ice",
+  "desc": "太った課長がフィギュアスケートに挑戦。転んでも誇らしげ。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMzODM0NDk4LnBuZw==/315x250%23c/ywE%2Big.png",
+  "url": "https://diffinity.itch.io/kacho-on-ice"
+ },
+ {
+  "slug": "cat-sometimes-box",
+  "title_ja": "ねこ、ときどき、はこ",
+  "title_en": "Cat, Sometimes Box",
+  "desc": "走って、止まって、また走る。ダンボールに入ると世界が止まる。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMzNzg5MTQ5LnBuZw==/315x250%23c/jWoPKQ.png",
+  "url": "https://diffinity.itch.io/cat-sometimes-box"
+ },
+ {
+  "slug": "chameleon-vs-chameleon",
+  "title_ja": "カメレオン vs カメレオン",
+  "title_en": "Chameleon vs Chameleon",
+  "desc": "舌を伸ばして落下物を早い者勝ちで取る対戦。全5モード。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMzNjM4OTMyLnBuZw==/315x250%23c/QKBFrz.png",
+  "url": "https://diffinity.itch.io/chameleon-vs-chameleon"
+ },
+ {
+  "slug": "that-guy-i-passed-by",
+  "title_ja": "すれ違ったあいつ",
+  "title_en": "That Guy I Passed By",
+  "desc": "すれ違ったバイトくんの顔を、思い出して再現する記憶ゲーム。",
+  "tags": [
+   "笑える",
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMzNTQ5MjUzLnBuZw==/315x250%23c/cNaBx0.png",
+  "url": "https://diffinity.itch.io/that-guy-i-passed-by"
+ },
+ {
+  "slug": "hand-out-the-handouts",
+  "title_ja": "プリントを配れ",
+  "title_en": "Hand Out the Handouts",
+  "desc": "プリントがめくれない。30人の生徒が見ている。60秒で30枚配れ。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMzMzU3MjQ5LnBuZw==/315x250%23c/W8zVDC.png",
+  "url": "https://diffinity.itch.io/hand-out-the-handouts"
+ },
+ {
+  "slug": "the-thinker-wants-to-be-buried",
+  "title_ja": "考える人は埋もれたい",
+  "title_en": "The Thinker Wants to Be Buried",
+  "desc": "見られ続けるのに疲れた考える人を、雪に埋めて隠してあげる。",
+  "tags": [
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMzMTk0MTYzLnBuZw==/315x250%23c/On0%2FtY.png",
+  "url": "https://diffinity.itch.io/the-thinker-wants-to-be-buried"
+ },
+ {
+  "slug": "santa-drop-off",
+  "title_ja": "サンタは置き配中",
+  "title_en": "Santa Drop-off",
+  "desc": "メモを4秒で覚えて、無言で置き配。100軒の町に明かりを灯す。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMzMTU2NTExLnBuZw==/315x250%23c/PfnA8G.png",
+  "url": "https://diffinity.itch.io/santa-drop-off"
+ },
+ {
+  "slug": "brawl-reversi",
+  "title_ja": "ケンカリバーシ",
+  "title_en": "Brawl Reversi",
+  "desc": "負けそうなら殴れ。ケンカで盤面がひっくり返る6×6リバーシ。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyOTU2Mzk5LnBuZw==/315x250%23c/KwnNoI.png",
+  "url": "https://diffinity.itch.io/brawl-reversi"
+ },
+ {
+  "slug": "hold-fire",
+  "title_ja": "HOLD FIRE",
+  "title_en": "Hold Fire",
+  "desc": "全部倒して強くなる。それがシューティングの勝ち方、だよね？",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyODEyMTkwLnBuZw==/315x250%23c/UQxVLq.png",
+  "url": "https://diffinity.itch.io/hold-fire"
+ },
+ {
+  "slug": "shift-down",
+  "title_ja": "SHIFT DOWN",
+  "title_en": "Shift Down",
+  "desc": "書類ケースを届けろ。ジェット→パラシュート→車→徒歩、4段シフトダウン。",
+  "tags": [
+   "アクション",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMyODA2MzY4LnBuZw==/315x250%23c/gPxWQ2.png",
+  "url": "https://diffinity.itch.io/shift-down"
+ },
+ {
+  "slug": "knife-shaved-noodles",
+  "title_ja": "刀削麺",
+  "title_en": "Knife-Shaved Noodles",
+  "desc": "鍋の上で麺を削って落とす。タイミングひとつ。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMyNzQ5NTMzLnBuZw==/315x250%23c/%2BmSF7h.png",
+  "url": "https://diffinity.itch.io/knife-shaved-noodles"
+ },
+ {
+  "slug": "mont-lone-yay-paw",
+  "title_ja": "浮いたらすくえ！モンローンヤイポー",
+  "title_en": "Scoop It When It Floats!",
+  "desc": "浮いた瞬間に白玉をすくって注文に応える、120秒の屋台。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyNzQ2ODMyLnBuZw==/315x250%23c/mqPGIa.png",
+  "url": "https://diffinity.itch.io/mont-lone-yay-paw"
+ },
+ {
+  "slug": "forever-safe-island",
+  "title_ja": "ずっと、安全な島",
+  "title_en": "Forever Safe Island",
+  "desc": "安全な島で、ずっと暮らす。のんびりするゲーム。",
+  "tags": [
+   "物語"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyNjA3MDIyLnBuZw==/315x250%23c/19aT%2B%2B.png",
+  "url": "https://diffinity.itch.io/forever-safe-island"
+ },
+ {
+  "slug": "pinky-toe-racer",
+  "title_ja": "小指レーシング",
+  "title_en": "Pinky Toe Racer",
+  "desc": "巨人の足になって町を走る。小指だけは、絶対にぶつけるな。",
+  "tags": [
+   "笑える",
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyNTk4NzEyLnBuZw==/315x250%23c/lQJgZw.png",
+  "url": "https://diffinity.itch.io/pinky-toe-racer"
+ },
+ {
+  "slug": "xiaolongbao-love",
+  "title_ja": "小籠包ラブ",
+  "title_en": "Xiaolongbao Love",
+  "desc": "小籠包屋の看板娘の顔を読んで口説く恋愛シミュレーション。全5エンド。",
+  "tags": [
+   "物語"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyMzA2NjM1LnBuZw==/315x250%23c/414JJS.png",
+  "url": "https://diffinity.itch.io/xiaolongbao-love"
+ },
+ {
+  "slug": "mostly-mochi",
+  "title_ja": "もち、時々ニセモノ",
+  "title_en": "Mostly Mochi (Sometimes Fake)",
+  "desc": "もちを落として合体させ、鏡餅を目指す。ただし時々ニセモノが混ざる。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMyMTUwNDIwLnBuZw==/315x250%23c/AIeF80.png",
+  "url": "https://diffinity.itch.io/mostly-mochi"
+ },
+ {
+  "slug": "im-awake",
+  "title_ja": "起きてるよ！",
+  "title_en": "I'm Awake!",
+  "desc": "父のテレビを消すのは、本当に寝た瞬間だけ。早すぎると「起きてるよ！」",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMxOTIwMTU3LnBuZw==/315x250%23c/%2FZud8I.png",
+  "url": "https://diffinity.itch.io/im-awake"
+ },
+ {
+  "slug": "failed-diving-championship",
+  "title_ja": "失敗飛び込み選手権",
+  "title_en": "Failed Diving Championship",
+  "desc": "腹・背中・頭から。30回の飛び込みを、失敗の見事さで採点する。",
+  "tags": [
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMxODQzNTczLnBuZw==/315x250%23c/zEsKm9.png",
+  "url": "https://diffinity.itch.io/failed-diving-championship"
+ },
+ {
+  "slug": "say-it-in-japanese",
+  "title_ja": "Say It In Japanese?!",
+  "title_en": "Say It in Japanese?!",
+  "desc": "マイクに向かって日本語を発音する挑戦。全10レベル、容赦なし。",
+  "tags": [
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMxNzU2Nzg5LnBuZw==/315x250%23c/laE%2BRQ.png",
+  "url": "https://diffinity.itch.io/say-it-in-japanese"
+ },
+ {
+  "slug": "mole-brothers",
+  "title_ja": "モグラ三兄弟",
+  "title_en": "Mole Brothers",
+  "desc": "モグラ三兄弟のゲーム。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMxNzIzNzc1LnBuZw==/315x250%23c/ktNaKe.png",
+  "url": "https://diffinity.itch.io/mole-brothers"
+ },
+ {
+  "slug": "run-tofu",
+  "title_ja": "逃げろ！豆腐",
+  "title_en": "Run! Tofu",
+  "desc": "今夜味噌汁になるはずだった豆腐が、逃げた。",
+  "tags": [
+   "アクション",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMxNTY1MzQwLnBuZw==/315x250%23c/W9sSbr.png",
+  "url": "https://diffinity.itch.io/run-tofu"
+ },
+ {
+  "slug": "galton-hidden-bias",
+  "title_ja": "GALTON HIDDEN BIAS",
+  "title_en": "Galton Hidden Bias",
+  "desc": "ガルトンボードに隠れた偏りを読んで、チップを賭ける。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMxMjY5MjgxLmpwZw==/315x250%23c/EkVK88.jpg",
+  "url": "https://diffinity.itch.io/galton-hidden-bias"
+ },
+ {
+  "slug": "tofu-stack",
+  "title_ja": "Tofu Stack",
+  "title_en": "Tofu Stack",
+  "desc": "つかんで1秒待って、揺れで判定。本物は積み、ニセモノは投げる。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwOTkzMDczLmpwZw==/315x250%23c/Alu7fQ.jpg",
+  "url": "https://diffinity.itch.io/tofu-stack"
+ },
+ {
+  "slug": "goblin-rush",
+  "title_ja": "ゴブリンの逆襲",
+  "title_en": "Goblin Rush",
+  "desc": "逆ヴァンサバ。ゴブリンの群れを率いて10人の勇者を倒す。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwOTM4MTI4LmpwZw==/315x250%23c/fuMBVH.jpg",
+  "url": "https://diffinity.itch.io/goblin-rush"
+ },
+ {
+  "slug": "tofu-or-not-tofu",
+  "title_ja": "豆腐 or Not 豆腐",
+  "title_en": "Tofu or Not Tofu",
+  "desc": "豆腐だけを殴れ。それ以外は噛みついてくる。小バズりした代表作。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzMwOTMzOTIzLmpwZw==/315x250%23c/X6IAPI.jpg",
+  "url": "https://diffinity.itch.io/tofu-or-not-tofu"
+ },
+ {
+  "slug": "fleet-werewolf",
+  "title_ja": "艦隊人狼",
+  "title_en": "Fleet Werewolf",
+  "desc": "海戦×人狼。4人の副官のうち1人は敵のスパイで、助言はほぼ外れる。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwNzE4ODI0LmpwZw==/315x250%23c/Jx3JR%2F.jpg",
+  "url": "https://diffinity.itch.io/fleet-werewolf"
+ },
+ {
+  "slug": "hole-digger-inc",
+  "title_ja": "Hole Digger inc.",
+  "title_en": "Hole Digger Inc.",
+  "desc": "深く掘って予算を管理し、倒産を避ける放置系掘削経営。",
+  "tags": [
+   "物語"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwNDgxOTUyLmpwZw==/315x250%23c/4%2FoWml.jpg",
+  "url": "https://diffinity.itch.io/hole-digger-inc"
+ },
+ {
+  "slug": "enoki-harvest",
+  "title_ja": "Enoki Harvest",
+  "title_en": "Enoki Harvest",
+  "desc": "育てて、揃えて、収穫する。完璧なえのきを目指す精密ゲーム。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwMzA5MDcxLmpwZw==/315x250%23c/MwUWps.jpg",
+  "url": "https://diffinity.itch.io/enoki-harvest"
+ },
+ {
+  "slug": "titan-breaker",
+  "title_ja": "Titan Breaker",
+  "title_en": "Titan Breaker",
+  "desc": "戦車コックピット視点で巨大ロボットの部位を撃ち落とす。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwMjkyMTEyLnBuZw==/315x250%23c/Bg9s7d.png",
+  "url": "https://diffinity.itch.io/titan-breaker"
+ },
+ {
+  "slug": "public-posts",
+  "title_ja": "Public posts",
+  "title_en": "Public Posts",
+  "desc": "親友のアオイがいなくなった。残されたSNSの投稿から居場所を探せ。",
+  "tags": [
+   "物語"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwMjcyNTMxLmpwZw==/315x250%23c/ojwS8W.jpg",
+  "url": "https://diffinity.itch.io/public-posts"
+ },
+ {
+  "slug": "raid-on-the-bay",
+  "title_ja": "Raid on the Bay",
+  "title_en": "Raid on the Bay",
+  "desc": "レトロなヘリシューティング。敵工場を壊して生存者を救い帰還する。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwMjM0NDgxLmpwZw==/315x250%23c/jmIFPn.jpg",
+  "url": "https://diffinity.itch.io/raid-on-the-bay"
+ },
+ {
+  "slug": "wotbf",
+  "title_ja": "Wolves of the Battlefield",
+  "title_en": "Wolves of the Battlefield",
+  "desc": "3匹の狼を戦場で率いる。遮蔽物に隠れ、戦い、生き延びろ。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzMwMTEzNDAzLnBuZw==/315x250%23c/6wJoNY.png",
+  "url": "https://diffinity.itch.io/wotbf"
+ },
+ {
+  "slug": "the-return-of-the-30",
+  "title_ja": "30人の帰還",
+  "title_en": "The Return of the 30",
+  "desc": "30人の兵士を率いる。砲撃、待ち伏せ、不可能な選択。全員の名前に意味がある。",
+  "tags": [
+   "物語",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzI5OTg0ODUwLnBuZw==/315x250%23c/zTP7WH.png",
+  "url": "https://diffinity.itch.io/the-return-of-the-30"
+ },
+ {
+  "slug": "nitoryu",
+  "title_ja": "NITORYU",
+  "title_en": "Nitoryu",
+  "desc": "二刀、五輪、一つの盤。武蔵の五輪書を巡るマッチ3。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5ODcxMzU5LmpwZw==/315x250%23c/lsGgsG.jpg",
+  "url": "https://diffinity.itch.io/nitoryu"
+ },
+ {
+  "slug": "run-to-toilet-dash",
+  "title_ja": "run to toilet dash",
+  "title_en": "Run to Toilet Dash",
+  "desc": "限界が来る前に、交互タップでトイレまで走れ。",
+  "tags": [
+   "笑える",
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5Nzc2MDc5LnBuZw==/315x250%23c/6eF2s4.png",
+  "url": "https://diffinity.itch.io/run-to-toilet-dash"
+ },
+ {
+  "slug": "alien-firework-maker",
+  "title_ja": "Alien Firework Maker",
+  "title_en": "Alien Firework Maker",
+  "desc": "歓声を悲鳴と勘違いした宇宙人が、花火で地球を攻撃する。",
+  "tags": [
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5NDM1MTM0LnBuZw==/315x250%23c/S%2BUVj0.png",
+  "url": "https://diffinity.itch.io/alien-firework-maker"
+ },
+ {
+  "slug": "fiva",
+  "title_ja": "Facial Intensity Variable Apparatus",
+  "title_en": "FIVA",
+  "desc": "押さえる長さで表情が変わる、自動生成の顔。",
+  "tags": [
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5Mzg0NjcwLnBuZw==/315x250%23c/us4bUz.png",
+  "url": "https://diffinity.itch.io/fiva"
+ },
+ {
+  "slug": "calm-down",
+  "title_ja": "Calm Down",
+  "title_en": "Calm Down",
+  "desc": "ただ、彼を落ち着かせる。それだけが仕事。",
+  "tags": [
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5MzUxMjU1LnBuZw==/315x250%23c/l%2BFCgk.png",
+  "url": "https://diffinity.itch.io/calm-down"
+ },
+ {
+  "slug": "onigiri-panic",
+  "title_ja": "おにぎりパニック",
+  "title_en": "Onigiri Panic",
+  "desc": "噛んで、飲んで、お茶をすすって60秒生き延びる。",
+  "tags": [
+   "笑える",
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5Mjk5MTQ1LnBuZw==/315x250%23c/G%2FiebI.png",
+  "url": "https://diffinity.itch.io/onigiri-panic"
+ },
+ {
+  "slug": "to-someone-unforgettable",
+  "title_ja": "To Someone Unforgettable",
+  "title_en": "To Someone Unforgettable",
+  "desc": "20の質問と、送らない手紙。忘れられない人への言葉を探す。",
+  "tags": [
+   "物語"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5MjQ3MjI2LnBuZw==/315x250%23c/RW%2Bbt7.png",
+  "url": "https://diffinity.itch.io/to-someone-unforgettable"
+ },
+ {
+  "slug": "the-running-man",
+  "title_ja": "The Running Man",
+  "title_en": "The Running Man",
+  "desc": "走って、食べて、詰まらせて、また走る。100kmを目指す生存ラン。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5MjIxODcxLnBuZw==/315x250%23c/rwvgOU.png",
+  "url": "https://diffinity.itch.io/the-running-man"
+ },
+ {
+  "slug": "ai-crash-tetris",
+  "title_ja": "AI CRASH TETRIS",
+  "title_en": "AI Crash Tetris",
+  "desc": "AIは完璧なテトリスを打つ。仕事は邪魔をして落とすこと。",
+  "tags": [
+   "パズル",
+   "笑える"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI5MTUzMzk3LnBuZw==/315x250%23c/sBoCOA.png",
+  "url": "https://diffinity.itch.io/ai-crash-tetris"
+ },
+ {
+  "slug": "perfect-blast",
+  "title_ja": "Perfect Blast",
+  "title_en": "Perfect Blast",
+  "desc": "3秒で爆弾を3つ置いて、あとは爆発を眺めるだけ。",
+  "tags": [
+   "アクション"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI4ODU3MzMxLnBuZw==/315x250%23c/woBMGk.png",
+  "url": "https://diffinity.itch.io/perfect-blast"
+ },
+ {
+  "slug": "hatch-game",
+  "title_ja": "Hatch Game",
+  "title_en": "Hatch Game",
+  "desc": "小さな卵を、完璧なタイミングで立派なドラゴンに育てる。",
+  "tags": [
+   "物語"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI4NjIxNDQ2LnBuZw==/315x250%23c/q2SNOO.png",
+  "url": "https://diffinity.itch.io/hatch-game"
+ },
+ {
+  "slug": "blind-hold",
+  "title_ja": "Blind Hold",
+  "title_en": "Blind Hold",
+  "desc": "度胸を保てるか。CPUとのブラフとタイミング勝負。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI4NDQzMDAwLmpwZw==/315x250%23c/z7YPeC.jpg",
+  "url": "https://diffinity.itch.io/blind-hold"
+ },
+ {
+  "slug": "pulse-duo",
+  "title_ja": "Pulse Duo",
+  "title_en": "Pulse Duo",
+  "desc": "ふたりのリズムを合わせるゲーム。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI4NDQzMDAwLmpwZw==/315x250%23c/SP%2FKSB.jpg",
+  "url": "https://diffinity.itch.io/pulse-duo"
+ },
+ {
+  "slug": "word-scale",
+  "title_ja": "Word Scale",
+  "title_en": "Word Scale – Weigh Any Word",
+  "desc": "どんな言葉でも量れる、天秤のゲーム。",
+  "tags": [
+   "パズル"
+  ],
+  "pickup": false,
+  "cover": "https://img.itch.zone/aW1nLzI4NDMzNjk5LnBuZw==/315x250%23c/51X6yu.png",
+  "url": "https://diffinity.itch.io/word-scale"
+ },
+ {
+  "slug": "diffinity",
+  "title_ja": "Diffinity ―差ピクロス―",
+  "title_en": "Diffinity",
+  "desc": "隣り合う数字の「差」だけをヒントに解く論理パズル。処女作。",
+  "tags": [
+   "パズル",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzI4NDMyODMwLnBuZw==/315x250%23c/DI21tY.png",
+  "url": "https://diffinity.itch.io/diffinity"
+ }
+]
