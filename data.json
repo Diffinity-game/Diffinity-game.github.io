@@ -1,5 +1,18 @@
 [
  {
+  "slug": "tear-roll-repeat",
+  "title_ja": "ちぎって、丸めて、並べ続けます",
+  "title_en": "Tear, Roll, Repeat!",
+  "desc": "記念すべき50作品目。生地をすごいスピードでちぎり続ける。バラバラだと、こげる・生焼け。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzM0MjQxODI2LnBuZw==/508x254%23b/Fkv%2BHU.png",
+  "url": "https://diffinity.itch.io/tear-roll-repeat"
+ },
+ {
   "slug": "famous-intros-nothing-else",
   "title_ja": "名曲、イントロだけ",
   "title_en": "Famous Intros, Nothing Else",
