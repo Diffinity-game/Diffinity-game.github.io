@@ -8,36 +8,46 @@
 <meta property="og:image" content="https://img.itch.zone/aW1nLzMxNzU2Nzg5LnBuZw==/315x250%23c/laE%2BRQ.png">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff8e7;color:#2b2b2b;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
-.wrap{max-width:960px;margin:0 auto;padding:24px 16px 48px}
-h1{font-size:28px;text-align:center;margin:8px 0 4px}
-.sub{text-align:center;color:#666;font-size:15px;line-height:1.7;margin:0 0 18px}
-.how{background:#fff;border:2px solid #2b2b2b;border-radius:12px;padding:12px 16px;font-size:14px;line-height:1.8;max-width:640px;margin:0 auto 20px}
+body{margin:0;color:#ffffff;font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif;background:#000040;background-image:radial-gradient(#ffffff 1px,transparent 1.4px),radial-gradient(#ffff99 1px,transparent 1.4px);background-size:90px 90px,140px 140px;background-position:0 0,45px 70px}
+.wrap{max-width:900px;margin:0 auto;padding:18px 12px 40px;background:rgba(0,0,64,.82);border-left:3px ridge #c0c0c0;border-right:3px ridge #c0c0c0}
+h1{font-size:34px;text-align:center;margin:10px 0 6px;line-height:1.35;background:linear-gradient(90deg,#ff6666,#ffcc33,#66ff66,#66ccff,#ff66ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(2px 2px 0 #000)}
+.marquee{background:#000080;color:#ffff00;border:2px ridge #c0c0c0;padding:6px 0;font-weight:bold;overflow:hidden;white-space:nowrap}
+.marquee span{display:inline-block;animation:marq 18s linear infinite}
+@keyframes marq{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+.counter{text-align:center;margin:10px 0;font-size:14px}
+.counter b{background:#000;color:#00ff00;font-family:monospace;padding:2px 8px;border:2px inset #c0c0c0;letter-spacing:3px}
+.blink{color:#ff6666;font-weight:bold;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+hr.rainbow{border:0;height:6px;background:linear-gradient(90deg,red,orange,yellow,green,blue,purple);margin:16px 0}
+.sub{text-align:center;color:#ffffcc;font-size:15px;line-height:1.8;margin:0 0 14px}
+.how{background:#ffffcc;color:#000;border:3px ridge #c0c0c0;padding:12px 16px;font-size:14px;line-height:1.8;max-width:640px;margin:0 auto 18px}
 .how b{background:#ffe14d;padding:0 4px}
-.controls{max-width:640px;margin:0 auto 18px}
-#q{width:100%;padding:12px 16px;font-size:16px;border:2px solid #2b2b2b;border-radius:999px;background:#fff}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 4px}
-.chip{border:2px solid #2b2b2b;background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;font-weight:bold;cursor:pointer}
-.chip.on{background:#2b2b2b;color:#fff}
-.count{text-align:center;color:#888;font-size:13px;margin:10px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-.card{background:#fff;border:2px solid #2b2b2b;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:315/250;object-fit:cover;display:block;background:#eee}
+.controls{max-width:640px;margin:0 auto 14px}
+#q{width:100%;padding:10px 12px;font-size:16px;border:3px inset #c0c0c0;background:#fff;color:#000;border-radius:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 4px}
+.chip{border:3px outset #c0c0c0;background:#c0c0c0;color:#000;padding:6px 14px;font-size:14px;font-weight:bold;cursor:pointer;border-radius:0}
+.chip.on{border-style:inset;background:#000080;color:#ffff00}
+.count{text-align:center;color:#aaffff;font-size:13px;margin:8px 0 14px}
+.social a{background:#c0c0c0!important;border:3px outset #ffffff!important;border-radius:0!important;color:#0000cc!important}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:#fffff0;color:#000;border:3px ridge #c0c0c0;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:315/250;object-fit:cover;display:block;background:#eee;border-bottom:2px ridge #c0c0c0}
 .card .body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
-.card h2{font-size:18px;margin:0 0 2px}
-.card .en{font-size:12px;color:#999;margin:0 0 8px}
-.card p{font-size:14px;line-height:1.65;color:#444;margin:0 0 12px;flex:1}
+.card h2{font-size:18px;margin:0 0 2px;color:#000080}
+.card .en{font-size:12px;color:#666;margin:0 0 8px}
+.card p{font-size:14px;line-height:1.65;color:#222;margin:0 0 12px;flex:1}
 .tags{margin-bottom:12px}
-.tag{display:inline-block;background:#fff3c4;border:1px solid #e3c766;border-radius:999px;font-size:11px;padding:2px 9px;margin-right:5px}
-.play{display:block;text-align:center;background:#2b2b2b;color:#fff;border-radius:999px;padding:12px;font-size:16px;font-weight:bold;text-decoration:none}
-.detail{display:block;text-align:center;font-size:13px;color:#888;margin-top:9px}
-footer{text-align:center;color:#888;font-size:13px;line-height:1.9;margin-top:36px}
-footer a{color:#555}
+.tag{display:inline-block;background:#ffff99;border:1px solid #999900;font-size:11px;padding:2px 8px;margin-right:5px}
+.play{display:block;text-align:center;background:#0000cc;color:#ffff00;border:3px outset #6666ff;padding:11px;font-size:16px;font-weight:bold;text-decoration:underline}
+.detail{display:block;text-align:center;font-size:13px;color:#0000cc;margin-top:9px}
+footer{text-align:center;color:#ccccff;font-size:13px;line-height:1.9;margin-top:32px}
+footer a{color:#66ccff}
 .hero{max-width:640px;margin:0 auto}
-.hero img{width:100%;border:2px solid #2b2b2b;border-radius:14px;display:block}
-.hero h1{font-size:26px}
+.hero img{width:100%;border:3px ridge #c0c0c0;display:block}
+.hero h1{font-size:28px}
 .hero .desc{font-size:16px;line-height:1.9;text-align:center}
-.back{display:block;text-align:center;margin-top:22px;color:#555}
+.back{display:block;text-align:center;margin-top:22px;color:#66ccff}
+.site-icon{border:4px ridge #ffd700}
 </style></head><body>
 <div class="wrap"><div class="hero">
 <h1>Say It In Japanese?!</h1>
@@ -67,6 +77,6 @@ footer a{color:#555}
 <div class="tags"><span class="tag">笑える</span><span class="tag">パズル</span></div>
 <a class="play" href="https://diffinity.itch.io/that-guy-i-passed-by">あそぶ</a>
 <a class="detail" href="game-that-guy-i-passed-by.html">くわしく</a></div></article></div>
-<a class="back" href="index.html">← ゲーム一覧にもどる</a>
+<a class="back" href="game-index.html">← ゲーム一覧にもどる</a>
 <footer>Cuprum Legion ／ <a href="https://diffinity.itch.io/">itch.io</a></footer>
 </div></body></html>
