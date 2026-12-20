@@ -1,5 +1,18 @@
 [
  {
+  "slug": "sensen-ridatsu",
+  "title_ja": "戦線離脱 / BREAKING AWAY",
+  "title_en": "Breaking Away",
+  "desc": "51作品目。自機は上、追撃は下から。空母で150km先の味方艦隊へ逃げる逆向き縦シューティング。",
+  "tags": [
+   "アクション",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://img.itch.zone/aW1nLzM0MjQxMTg2LnBuZw==/315x250%23c/s7vi%2FV.png",
+  "url": "https://diffinity.itch.io/sensen-ridatsu"
+ },
+ {
   "slug": "tear-roll-repeat",
   "title_ja": "ちぎって、丸めて、並べ続けます",
   "title_en": "Tear, Roll, Repeat!",
