@@ -1,5 +1,18 @@
 [
  {
+  "slug": "thunder-hammer-mochi",
+  "title_ja": "雷神のハンマーで餅をつく",
+  "title_en": "Mochi vs Earth",
+  "desc": "53作品目。雷神のハンマーを借りて餅をつく。当たれば一撃完成、外したら地球が割れて人類滅亡。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://diffinity-game.github.io/cover-thunder-hammer-mochi.png",
+  "url": "https://diffinity.itch.io/thunder-hammer-mochi"
+ },
+ {
   "slug": "which-finger-are-you",
   "title_ja": "あなたはどの指？",
   "title_en": "Which Finger Are You?",
