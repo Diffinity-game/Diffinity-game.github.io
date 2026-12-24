@@ -1,5 +1,18 @@
 [
  {
+  "slug": "kaguya-hime-mukae",
+  "title_ja": "かぐや姫、迎えに行きます",
+  "title_en": "Fetching Princess Kaguya",
+  "desc": "54作品目。タケノコ型発射装置と両手の羽で、翁が384,400km先の月へかぐや姫を迎えに行く。連続タップで羽ばたく。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://diffinity-game.github.io/cover-kaguya-hime-mukae.png",
+  "url": "https://diffinity.itch.io/kaguya-hime-mukae"
+ },
+ {
   "slug": "thunder-hammer-mochi",
   "title_ja": "雷神のハンマーで餅をつく",
   "title_en": "Mochi vs Earth",
