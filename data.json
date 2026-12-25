@@ -1,5 +1,18 @@
 [
  {
+  "slug": "gummy-only",
+  "title_ja": "グミしかいらん！",
+  "title_en": "Gummy Only!",
+  "desc": "55作品目。おばあちゃんはグミが好き、飴は大嫌い。着地で見分けて噛むかペッするか。飴を噛むと入れ歯が吹っ飛ぶ。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://diffinity-game.github.io/cover-gummy-only.png",
+  "url": "https://diffinity.itch.io/gummy-only"
+ },
+ {
   "slug": "kaguya-hime-mukae",
   "title_ja": "かぐや姫、迎えに行きます",
   "title_en": "Fetching Princess Kaguya",
