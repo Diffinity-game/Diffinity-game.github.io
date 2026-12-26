@@ -1,5 +1,18 @@
 [
  {
+  "slug": "inchiki-uranai",
+  "title_ja": "インチキ占い師、はじめました",
+  "title_en": "Fake Fortune Teller, Open for Business",
+  "desc": "56作品目。霊感はありません。道具も全部ただの飾り。客の悩みに好きに答えて、壺を3万円で売りつけても構いません。客は5人。",
+  "tags": [
+   "笑える",
+   "おすすめ"
+  ],
+  "pickup": true,
+  "cover": "https://diffinity-game.github.io/cover-inchiki-uranai.png",
+  "url": "https://diffinity.itch.io/inchiki-uranai"
+ },
+ {
   "slug": "gummy-only",
   "title_ja": "グミしかいらん！",
   "title_en": "Gummy Only!",
